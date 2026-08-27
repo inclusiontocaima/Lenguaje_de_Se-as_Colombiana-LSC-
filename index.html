@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lengua de Señas Colombiana (LSC) | Inclusión y Comunicación</title>
+  <meta name="description" content="Página informativa sobre la Lengua de Señas Colombiana (LSC). Aprende, conoce y promueve la inclusión de la comunidad sorda en Colombia.">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      color: #1a1a2e;
+      background-color: #f8fafc;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      color: white;
+      padding: 1.2rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo span {
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #e0f2fe;
+      text-decoration: none;
+      margin-left: 1.8rem;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.88)),
+                  url('https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1600&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 7rem 5% 6rem;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      opacity: 0.95;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0ea5e9;
+      color: white;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .btn:hover {
+      background: #0284c7;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 4.5rem 5%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #0f172a;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #0ea5e9;
+      margin: 0.6rem auto 0;
+      border-radius: 2px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 3rem;
+      font-size: 1.1rem;
+      color: #334155;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 1.5rem;
+    }
+
+    .card h3 {
+      margin-bottom: 0.6rem;
+      color: #0f172a;
+    }
+
+    .card p {
+      color: #475569;
+      font-size: 0.95rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.2rem;
+      margin-top: 2rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+    .highlight {
+      background: #e0f2fe;
+      border-radius: 16px;
+      padding: 2.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      margin: 3rem 0;
+    }
+
+    .highlight img {
+      flex: 1;
+      min-width: 280px;
+      max-width: 400px;
+      border-radius: 12px;
+      object-fit: cover;
+      height: 280px;
+    }
+
+    .highlight-text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .highlight-text h3 {
+      color: #0369a1;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    footer {
+      background: #0f172a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 2.5rem 5%;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    footer p {
+      margin: 0.4rem 0;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      nav {
+        display: none;
+      }
+      header {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🤟 <span>LSC</span> Colombia</div>
+    <nav>
+      <a href="#que-es">¿Qué es?</a>
+      <a href="#importancia">Importancia</a>
+      <a href="#galeria">Galería</a>
+      <a href="#aprender">Aprender</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Lengua de Señas Colombiana</h1>
+    <p>Una lengua viva, visual y completa que conecta a la comunidad sorda de Colombia con el resto del país. Comunicación, cultura e inclusión.</p>
+    <a href="#que-es" class="btn">Conocer más</a>
+  </section>
+
+  <section id="que-es">
+    <h2>¿Qué es la LSC?</h2>
+    <p class="intro">
+      La <strong>Lengua de Señas Colombiana (LSC)</strong> es la lengua natural de las personas sordas en Colombia. 
+      Fue reconocida oficialmente por la <strong>Ley 324 de 1996</strong> como la lengua propia de la comunidad sorda del país. 
+      Tiene su propia gramática, vocabulario y expresiones culturales, y no es una simple traducción del español.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&q=80" alt="Manos comunicándose">
+        <div class="card-content">
+          <h3>Lengua visual</h3>
+          <p>Se comunica a través de las manos, expresiones faciales y movimiento del cuerpo. Es una lengua completa y natural.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&q=80" alt="Personas conversando">
+        <div class="card-content">
+          <h3>Comunidad sorda</h3>
+          <p>Más de 450.000 personas en Colombia tienen algún grado de discapacidad auditiva. La LSC es su principal medio de comunicación.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=80" alt="Estudiantes aprendiendo">
+        <div class="card-content">
+          <h3>Educación inclusiva</h3>
+          <p>Facilita el acceso a la educación, el trabajo y la vida social de las personas sordas y sus familias.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="importancia">
+    <h2>¿Por qué es importante?</h2>
+    
+    <div class="highlight">
+      <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80" alt="Inclusión y comunicación">
+      <div class="highlight-text">
+        <h3>Inclusión real</h3>
+        <p>
+          Aprender LSC rompe barreras. Permite que las personas oyentes se comuniquen directamente con la comunidad sorda, 
+          fomenta el respeto por la diversidad lingüística y cultural, y cumple con los derechos humanos de las personas con discapacidad.
+        </p>
+        <br>
+        <p>
+          En Colombia, la LSC es reconocida legalmente y se promueve en escuelas, universidades, instituciones públicas y medios de comunicación.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <h2>Galería de Comunicación e Inclusión</h2>
+    <p class="intro">Imágenes gratuitas que representan la comunicación visual, las manos y la inclusión (fuentes libres de uso).</p>
+    
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=500&q=80" alt="Manos en gesto">
+      <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=500&q=80" alt="Conversación grupal">
+      <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&q=80" alt="Comunicación inclusiva">
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=500&q=80" alt="Aprendizaje">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500&q=80" alt="Trabajo en equipo">
+      <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=500&q=80" alt="Manos unidas">
+    </div>
+  </section>
+
+  <section id="aprender">
+    <h2>¿Cómo aprender LSC?</h2>
+    <p class="intro">
+      Existen cursos presenciales y virtuales, diccionarios oficiales del Instituto Nacional para Sordos (INSOR) 
+      y recursos gratuitos en internet. ¡Empieza hoy a romper barreras!
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=80" alt="Aprendizaje">
+        <div class="card-content">
+          <h3>Cursos básicos</h3>
+          <p>Muchas universidades y asociaciones de sordos ofrecen cursos introductorios de LSC abiertos al público.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&q=80" alt="Práctica de señas">
+        <div class="card-content">
+          <h3>Practica todos los días</h3>
+          <p>La práctica constante con personas sordas es la mejor forma de avanzar y respetar la cultura sorda.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&q=80" alt="Comunidad">
+        <div class="card-content">
+          <h3>Únete a la comunidad</h3>
+          <p>Participa en eventos, talleres y actividades de la Federación Nacional de Sordos de Colombia (FENASCOL).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Lengua de Señas Colombiana (LSC)</strong> — Página informativa de inclusión</p>
+    <p>Imágenes de <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> (uso libre, similares a Pixabay)</p>
+    <p>© 2026 · Hecho con ❤️ por la inclusión</p>
+  </footer>
+
+</body>
+</html>
